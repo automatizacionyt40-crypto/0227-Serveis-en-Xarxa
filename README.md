@@ -14,7 +14,8 @@ Repositori on recullo les entregues del mòdul, organitzades per **resultat d'ap
 | RA01 | UD0 · Ubuntu Server | Instal·lació i documentació inicial | ✅ Lliurada | [Document](RA01/UD0_Ubuntu_Server/AA1_Installacio_Ubuntu_Server/README.md) · 59 captures · [.docx](RA01/UD0_Ubuntu_Server/AA1_Installacio_Ubuntu_Server/BUENO_ALEIX_UbuntuServer.docx) |
 | RA01 | UD2 · Serveis DHCP | AA2 · Desplegament, configuració i anàlisi de Kea DHCP | ✅ Lliurada | [Document](RA01/UD2_Serveis_DHCP/AA2_Desplegament_Analisi_Kea_DHCP/README.md) · 11 captures · [.docx](RA01/UD2_Serveis_DHCP/AA2_Desplegament_Analisi_Kea_DHCP/M0227_RA1_Aleix_Bueno.docx) |
 | RA01 | UD2 · Serveis DHCP | AA2 · Avaluació del servidor DHCP amb Kea | ✅ Lliurada | [Document](RA01/UD2_Serveis_DHCP/AA2_Avaluacio_Server_DHCP_Kea/README.md) · 8 captures |
-| RA02 | UD3 · Serveis de noms DNS | AA1 · Diagnosi DNS (teoria, `dig`, `nslookup`, Avahi/mDNS) | ✅ Lliurada | [Document](RA02/UD3_Serveis_de_Nom_DNS/AA1_Diagnosi_DNS/README.md) · 15 captures + vídeo |
+| RA02 | UD3 · Serveis de noms DNS | AA1 · Teoria del servei de noms (DNS) | ✅ Lliurada | [Document](RA02/UD3_Serveis_de_Nom_DNS/AA1_Teoria_Servei_Noms/README.md) · mapa conceptual + vídeo |
+| RA02 | UD3 · Serveis de noms DNS | AA2 · Comandes bàsiques i diagnosi DNS (`dig`, `nslookup`, Avahi/mDNS) | ✅ Lliurada | [Document](RA02/UD3_Serveis_de_Nom_DNS/AA2_Comandes_Basiques_Diagnosi_DNS/README.md) · 14 captures |
 
 ## Estructura
 
@@ -40,9 +41,12 @@ Repositori on recullo les entregues del mòdul, organitzades per **resultat d'ap
 │           └── Imatges/
 └── RA02/
     └── UD3_Serveis_de_Nom_DNS/
-        └── AA1_Diagnosi_DNS/
+        ├── AA1_Teoria_Servei_Noms/
+        │   ├── README.md
+        │   ├── enllac_video.txt
+        │   └── Imatges/
+        └── AA2_Comandes_Basiques_Diagnosi_DNS/
             ├── README.md
-            ├── enllac_video.txt
             └── Imatges/
 ```
 
@@ -57,8 +61,11 @@ Procés DORA, ports i opcions DHCP; configuració de `kea-dhcp4.conf` (xarxa `19
 ### RA01 · UD2 · Avaluació del servidor DHCP amb Kea
 Instal·lació i configuració del servidor DHCP **Kea** sobre **Ubuntu Server** i comprovació amb un client **Zorin OS**: preparació de l'entorn, instal·lació de Kea, configuració i proves de funcionament.
 
-### RA02 · UD3 · Diagnosi DNS
-Teoria del DNS (jerarquia, tipus de servidors, resolució recursiva i iterativa, registres) i pràctica de diagnosi amb `dig` (A, NS, SOA, PTR), `nslookup` (autoritativa i no autoritativa), `hostname` i **Avahi/mDNS**, amb una prova des d'un segon equip Windows. Inclou mapa conceptual i vídeo explicatiu.
+### RA02 · UD3 · AA1 Teoria del servei de noms (DNS)
+Funcions del DNS, jerarquia, tipus de servidors, resolució recursiva i iterativa, registres (A, AAAA, NS, SOA, MX, CNAME, PTR, TXT) i mDNS/Avahi. Inclou mapa conceptual i vídeo explicatiu.
+
+### RA02 · UD3 · AA2 Comandes bàsiques i diagnosi DNS
+Pràctica a Zorin OS: `ip a`, `dig` (A, NS, SOA, PTR), `nslookup` (autoritativa i no autoritativa), `hostname`, servei **Avahi** i resolució `.local`, `ping`, i prova de mDNS des d'un segon equip Windows.
 
 ## Entorn de treball
 - VirtualBox

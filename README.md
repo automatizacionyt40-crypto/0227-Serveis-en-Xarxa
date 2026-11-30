@@ -12,8 +12,6 @@ Repositori on recullo les entregues del mòdul, organitzades per **resultat d'ap
 | RA | Unitat | Activitat | Estat | Entrega |
 |---|---|---|---|---|
 | RA01 | UD0 · Ubuntu Server | Instal·lació i documentació inicial | ✅ Lliurada | [Document](RA01/UD0_Ubuntu_Server/AA1_Installacio_Ubuntu_Server/README.md) · 59 captures · [.docx](RA01/UD0_Ubuntu_Server/AA1_Installacio_Ubuntu_Server/BUENO_ALEIX_UbuntuServer.docx) |
-| RA01 | UD1 · Repàs TCP/IP | Repàs de xarxes TCP/IP | ⏳ Pendent d'afegir | [Carpeta](RA01/UD1_Repas_TCP_IP/Repas_Xarxes_TCP_IP) |
-| RA01 | UD2 · Serveis DHCP | AA1 · Teoria DHCP | ⏳ Pendent d'afegir | [Carpeta](RA01/UD2_Serveis_DHCP/AA1_Teoria_DHCP) |
 | RA01 | UD2 · Serveis DHCP | AA2 · Desplegament, configuració i anàlisi de Kea DHCP | ✅ Lliurada | [Document](RA01/UD2_Serveis_DHCP/AA2_Desplegament_Analisi_Kea_DHCP/README.md) · 11 captures · [.docx](RA01/UD2_Serveis_DHCP/AA2_Desplegament_Analisi_Kea_DHCP/M0227_RA1_Aleix_Bueno.docx) |
 | RA01 | UD2 · Serveis DHCP | AA2 · Avaluació del servidor DHCP amb Kea | ✅ Lliurada | [Document](RA01/UD2_Serveis_DHCP/AA2_Avaluacio_Server_DHCP_Kea/README.md) · 8 captures |
 | RA02 | UD3 · Serveis de noms DNS | AA1 · Diagnosi DNS (teoria, `dig`, `nslookup`, Avahi/mDNS) | ✅ Lliurada | [Document](RA02/UD3_Serveis_de_Nom_DNS/AA1_Diagnosi_DNS/README.md) · 15 captures + vídeo |
